@@ -13,7 +13,7 @@ and Trainee Engineer (AI/Life Sciences) roles in biopharma.
 logic, subqueries), relational database design, SQLite, Python (data
 generation and scripting), data analysis and reporting.
 
-## ⚠️ About the data
+## ⚠️About the data
 
 The dataset (`clinical_trials.csv`, 260 records) is **synthetic sample data**
 generated to mirror the real structure of ClinicalTrials.gov records —
@@ -21,8 +21,7 @@ same fields (condition, phase, sponsor, enrollment, status, dates), same
 realistic phase/status/sponsor distributions. It is **not** scraped or
 downloaded from ClinicalTrials.gov. This was a deliberate choice to get a
 working, shareable project built quickly; the SQL skills and the query
-logic transfer directly to the real dataset if you want to extend this
-later (ClinicalTrials.gov publishes a full downloadable dataset).
+logic transfer directly to the real dataset
 
 ## Project structure
 
