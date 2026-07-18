@@ -13,7 +13,7 @@ and Trainee Engineer (AI/Life Sciences) roles in biopharma.
 logic, subqueries), relational database design, SQLite, Python (data
 generation and scripting), data analysis and reporting.
 
-## ⚠️About the data
+## About the data
 
 The dataset (`clinical_trials.csv`, 260 records) is **synthetic sample data**
 generated to mirror the real structure of ClinicalTrials.gov records —
