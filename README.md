@@ -6,7 +6,7 @@ activity, how trial duration and enrollment vary by phase, which sponsors
 run the most trials, and where non-completion risk concentrates.
 
 Built as a fast, focused portfolio piece to demonstrate applied SQL skills
-on a life-sciences dataset — relevant to Program Manager, Business Analyst,
+on a life-sciences dataset, relevant to Program Manager, Business Analyst,
 and Trainee Engineer (AI/Life Sciences) roles in biopharma.
 
 **Skills demonstrated:** SQL (JOINs, GROUP BY, HAVING, CASE/conditional
@@ -16,7 +16,7 @@ generation and scripting), data analysis and reporting.
 ## About the data
 
 The dataset (`clinical_trials.csv`, 260 records) is **synthetic sample data**
-generated to mirror the real structure of ClinicalTrials.gov records —
+generated to mirror the real structure of ClinicalTrials.gov records,
 same fields (condition, phase, sponsor, enrollment, status, dates), same
 realistic phase/status/sponsor distributions. It is **not** scraped or
 downloaded from ClinicalTrials.gov. This was a deliberate choice to get a
