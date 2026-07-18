@@ -1,0 +1,261 @@
+nct_id,title,condition,phase,status,sponsor_type,sponsor_name,country,enrollment,start_date,completion_date,duration_days
+NCT60000037,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 1,Completed,Industry,Gilead Sciences,India,39,2019-12-23,2020-08-01,222
+NCT60000074,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 1/Phase 2,Recruiting,Industry,AstraZeneca,Brazil,316,2023-09-15,2024-12-14,456
+NCT60000111,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 3,Completed,Industry,Merck,United Kingdom,563,2021-05-31,2024-08-18,1175
+NCT60000148,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 2,Completed,Industry,Merck,United States,128,2024-02-25,2024-04-25,60
+NCT60000185,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 1,Completed,Academic,UCSF,South Africa,15,2021-02-26,2021-10-16,232
+NCT60000222,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 3,Suspended,Government,National Institutes of Health,Australia,682,2022-02-12,2023-01-06,328
+NCT60000259,A Study of an Investigational Treatment for Chronic Kidney Disease,Chronic Kidney Disease,Phase 2,Completed,Industry,Regeneron,India,196,2020-12-01,2022-01-06,401
+NCT60000296,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 2,Suspended,Academic,University of Oxford,Canada,257,2019-08-18,2021-02-14,546
+NCT60000333,A Study of an Investigational Treatment for Psoriasis,Psoriasis,Phase 2,Completed,Government,Indian Council of Medical Research,Canada,95,2021-05-20,2022-07-27,433
+NCT60000370,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 1,Completed,Academic,Harvard Medical School,South Africa,10,2023-10-21,2024-08-23,307
+NCT60000407,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 4,Completed,Industry,Amgen,United States,972,2020-03-25,2021-09-12,536
+NCT60000444,A Study of an Investigational Treatment for Obesity,Obesity,Phase 2/Phase 3,Completed,Academic,National University of Singapore,Brazil,296,2021-10-26,2024-11-10,1111
+NCT60000481,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 3,Completed,Government,NHS England,Canada,684,2020-04-01,2022-07-30,850
+NCT60000518,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 4,Terminated,Industry,Eli Lilly,United Kingdom,741,2024-09-10,2026-10-19,769
+NCT60000555,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 3,Recruiting,Industry,Sanofi,United Kingdom,500,2024-12-12,2028-06-05,1271
+NCT60000592,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 1,Withdrawn,Government,NHS England,Germany,253,2019-08-26,2020-04-28,246
+NCT60000629,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 1,Recruiting,Industry,Amgen,Brazil,182,2020-05-30,2021-04-01,306
+NCT60000666,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 1,Recruiting,Academic,University of Oxford,Brazil,10,2021-04-03,2021-11-09,220
+NCT60000703,A Study of an Investigational Treatment for Multiple Sclerosis,Multiple Sclerosis,Phase 2,Recruiting,Industry,AstraZeneca,India,245,2022-10-16,2024-12-02,778
+NCT60000740,A Study of an Investigational Treatment for HIV Infection,HIV Infection,Phase 1/Phase 2,Completed,Academic,University of Oxford,India,75,2019-05-09,2020-08-06,455
+NCT60000777,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 2,Recruiting,Industry,Gilead Sciences,South Africa,389,2024-04-20,2025-10-21,549
+NCT60000814,A Study of an Investigational Treatment for Obesity,Obesity,Phase 1/Phase 2,Completed,Industry,GSK,Australia,82,2024-03-27,2025-06-22,452
+NCT60000851,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 1,"Active, not recruiting",Academic,Johns Hopkins University,Germany,212,2021-02-23,2021-11-23,273
+NCT60000888,A Study of an Investigational Treatment for Obesity,Obesity,Phase 1/Phase 2,Recruiting,Government,National Institutes of Health,Japan,298,2020-02-06,2022-09-14,951
+NCT60000925,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 4,Withdrawn,Academic,Mayo Clinic,Australia,935,2024-06-12,2024-11-05,146
+NCT60000962,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 1,Completed,Industry,Regeneron,Japan,235,2022-03-14,2022-05-13,60
+NCT60000999,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 3,Recruiting,Industry,AstraZeneca,United States,548,2019-09-07,2022-02-21,898
+NCT60001036,A Study of an Investigational Treatment for HIV Infection,HIV Infection,Phase 2,Withdrawn,Industry,Novartis,Brazil,174,2019-11-25,2021-06-29,582
+NCT60001073,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 3,Completed,Industry,Regeneron,South Africa,579,2021-10-05,2024-01-04,821
+NCT60001110,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 2,Recruiting,Industry,Regeneron,France,105,2021-04-16,2022-07-20,460
+NCT60001147,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 2,"Active, not recruiting",Industry,Sanofi,India,359,2019-02-08,2019-04-09,60
+NCT60001184,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 1,Completed,Industry,Regeneron,Canada,10,2019-10-09,2020-08-02,298
+NCT60001221,A Study of an Investigational Treatment for Chronic Kidney Disease,Chronic Kidney Disease,Phase 2,Recruiting,Industry,Amgen,Brazil,54,2019-02-02,2020-03-29,421
+NCT60001258,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 4,Completed,Industry,Pfizer,Brazil,1102,2020-09-28,2021-12-19,447
+NCT60001295,A Study of an Investigational Treatment for Psoriasis,Psoriasis,Phase 1/Phase 2,Recruiting,Industry,Bristol Myers Squibb,France,206,2019-07-28,2021-01-27,549
+NCT60001332,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 1,Completed,Industry,Merck,United Kingdom,10,2023-12-15,2024-05-18,155
+NCT60001369,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 1,Withdrawn,Academic,Mayo Clinic,Brazil,10,2019-05-28,2020-03-19,296
+NCT60001406,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 2,Completed,Industry,Regeneron,United States,330,2023-01-05,2024-08-02,575
+NCT60001443,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 2,Recruiting,Government,Indian Council of Medical Research,United Kingdom,10,2021-08-27,2024-01-24,880
+NCT60001480,A Study of an Investigational Treatment for Chronic Kidney Disease,Chronic Kidney Disease,Phase 3,Completed,Academic,UCSF,Australia,862,2021-10-13,2024-02-01,841
+NCT60001517,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 2,Completed,Industry,AstraZeneca,Japan,471,2022-12-03,2024-02-01,425
+NCT60001554,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 1/Phase 2,"Active, not recruiting",Industry,Merck,India,264,2022-02-17,2022-12-29,315
+NCT60001591,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 2,Completed,Government,NHS England,United Kingdom,268,2021-12-23,2024-02-18,787
+NCT60001628,A Study of an Investigational Treatment for Multiple Sclerosis,Multiple Sclerosis,Phase 3,Completed,Academic,Johns Hopkins University,Australia,835,2021-02-17,2023-07-22,885
+NCT60001665,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 2,Terminated,Academic,University of Oxford,Canada,314,2023-11-02,2026-01-02,792
+NCT60001702,A Study of an Investigational Treatment for Psoriasis,Psoriasis,Phase 3,"Active, not recruiting",Industry,Regeneron,France,743,2024-09-08,2026-10-30,782
+NCT60001739,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 3,Recruiting,Industry,Biogen,Australia,515,2020-12-13,2022-11-13,700
+NCT60001776,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 3,Completed,Industry,Amgen,South Africa,635,2022-08-12,2024-03-01,567
+NCT60001813,A Study of an Investigational Treatment for Asthma,Asthma,Phase 2,"Active, not recruiting",Other,PATH,United Kingdom,436,2019-12-14,2021-04-08,481
+NCT60001850,A Study of an Investigational Treatment for Migraine,Migraine,Phase 2,Terminated,Academic,Harvard Medical School,Germany,256,2021-03-26,2022-10-21,574
+NCT60001887,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 2/Phase 3,"Active, not recruiting",Industry,Regeneron,South Africa,205,2021-03-07,2022-11-12,615
+NCT60001924,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 1/Phase 2,"Active, not recruiting",Industry,Amgen,India,385,2023-10-08,2025-01-21,471
+NCT60001961,A Study of an Investigational Treatment for Epilepsy,Epilepsy,Phase 2,Recruiting,Government,National Institutes of Health,Japan,10,2020-06-30,2022-03-21,629
+NCT60001998,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 2/Phase 3,Withdrawn,Government,Indian Council of Medical Research,Brazil,184,2023-10-14,2025-12-23,801
+NCT60002035,A Study of an Investigational Treatment for Chronic Kidney Disease,Chronic Kidney Disease,Phase 3,Recruiting,Industry,AstraZeneca,France,610,2024-11-05,2026-09-04,668
+NCT60002072,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 1,Completed,Industry,Sanofi,Brazil,143,2019-11-27,2020-09-01,279
+NCT60002109,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 3,Completed,Industry,Eli Lilly,Japan,708,2023-08-31,2027-08-20,1450
+NCT60002146,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 4,Recruiting,Academic,All India Institute of Medical Sciences,Japan,855,2019-01-25,2020-09-28,612
+NCT60002183,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 3,Withdrawn,Industry,Gilead Sciences,Brazil,608,2021-06-22,2023-04-02,649
+NCT60002220,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 1,Completed,Academic,All India Institute of Medical Sciences,United Kingdom,10,2024-03-29,2025-06-18,446
+NCT60002257,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 1,Completed,Academic,Stanford University,India,185,2023-10-22,2024-08-18,301
+NCT60002294,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 2,Completed,Industry,Sanofi,Australia,10,2022-02-13,2023-08-11,544
+NCT60002331,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 3,Recruiting,Academic,Stanford University,Canada,388,2021-07-07,2023-02-04,577
+NCT60002368,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 3,Withdrawn,Industry,Novartis,South Africa,769,2020-09-16,2023-03-30,925
+NCT60002405,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 2/Phase 3,Completed,Academic,UCSF,United Kingdom,261,2020-04-14,2022-02-27,684
+NCT60002442,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 1,Completed,Industry,Biogen,Australia,24,2023-06-13,2024-03-31,292
+NCT60002479,A Study of an Investigational Treatment for HIV Infection,HIV Infection,Phase 3,Recruiting,Industry,Amgen,France,414,2020-05-10,2023-02-20,1016
+NCT60002516,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 2,Completed,Industry,Eli Lilly,Canada,10,2019-02-21,2021-03-07,745
+NCT60002553,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 2,Completed,Government,NHS England,United Kingdom,382,2023-11-19,2025-08-22,642
+NCT60002590,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 2/Phase 3,Withdrawn,Academic,National University of Singapore,Australia,451,2022-01-04,2023-08-10,583
+NCT60002627,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 2,Recruiting,Academic,All India Institute of Medical Sciences,Canada,224,2019-04-28,2020-05-04,372
+NCT60002664,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 1/Phase 2,"Active, not recruiting",Industry,Regeneron,South Africa,57,2022-02-05,2022-10-16,253
+NCT60002701,A Study of an Investigational Treatment for Asthma,Asthma,Phase 1,"Active, not recruiting",Industry,Amgen,Germany,10,2024-05-04,2024-10-31,180
+NCT60002738,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 1,Completed,Academic,Harvard Medical School,South Africa,90,2023-02-20,2023-07-08,138
+NCT60002775,A Study of an Investigational Treatment for Obesity,Obesity,Phase 4,Recruiting,Industry,Bristol Myers Squibb,France,976,2022-06-09,2023-10-01,479
+NCT60002812,A Study of an Investigational Treatment for Asthma,Asthma,Phase 2,"Active, not recruiting",Other,PATH,United Kingdom,388,2021-02-23,2022-10-01,585
+NCT60002849,A Study of an Investigational Treatment for HIV Infection,HIV Infection,Phase 4,Recruiting,Industry,Pfizer,Germany,993,2022-04-28,2023-09-04,494
+NCT60002886,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 3,Completed,Industry,Novartis,Brazil,526,2022-04-11,2024-08-04,846
+NCT60002923,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 1,Completed,Industry,Bristol Myers Squibb,Japan,104,2022-10-27,2023-07-04,250
+NCT60002960,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 1,Completed,Industry,AbbVie,United States,215,2020-09-13,2021-07-13,303
+NCT60002997,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 1,Completed,Academic,All India Institute of Medical Sciences,South Africa,10,2021-07-13,2022-03-23,253
+NCT60003034,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 2,Recruiting,Industry,AbbVie,South Africa,63,2019-09-04,2020-06-30,300
+NCT60003071,A Study of an Investigational Treatment for Asthma,Asthma,Phase 3,Completed,Industry,AstraZeneca,United Kingdom,727,2019-11-04,2022-10-17,1078
+NCT60003108,A Study of an Investigational Treatment for Migraine,Migraine,Phase 2,Completed,Industry,Merck,Japan,10,2019-10-19,2020-10-28,375
+NCT60003145,A Study of an Investigational Treatment for HIV Infection,HIV Infection,Phase 3,Withdrawn,Industry,Eli Lilly,Germany,447,2020-09-02,2024-06-27,1394
+NCT60003182,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 1,"Active, not recruiting",Academic,Harvard Medical School,Japan,84,2020-05-24,2020-11-09,169
+NCT60003219,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 4,Recruiting,Industry,Pfizer,South Africa,743,2019-06-13,2021-05-03,690
+NCT60003256,A Study of an Investigational Treatment for Migraine,Migraine,Phase 1/Phase 2,Completed,Other,PATH,South Africa,119,2019-03-26,2020-12-24,639
+NCT60003293,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 2/Phase 3,"Active, not recruiting",Industry,Eli Lilly,Japan,530,2022-02-13,2024-04-10,787
+NCT60003330,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 4,Recruiting,Industry,Sanofi,India,1102,2020-10-20,2021-10-10,355
+NCT60003367,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 3,Completed,Academic,Stanford University,Japan,721,2019-12-27,2022-02-24,790
+NCT60003404,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 3,Terminated,Industry,Takeda,Brazil,650,2024-03-07,2026-03-03,726
+NCT60003441,A Study of an Investigational Treatment for Multiple Sclerosis,Multiple Sclerosis,Phase 3,Recruiting,Industry,Novartis,Germany,495,2021-12-29,2022-07-29,212
+NCT60003478,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 3,Recruiting,Industry,Biogen,South Africa,474,2021-09-07,2023-12-18,832
+NCT60003515,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 2/Phase 3,Completed,Other,Bill & Melinda Gates Foundation,Japan,280,2020-04-26,2021-11-26,579
+NCT60003552,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 2,Completed,Academic,National University of Singapore,Germany,173,2024-02-14,2025-02-11,363
+NCT60003589,A Study of an Investigational Treatment for Migraine,Migraine,Phase 2,Terminated,Government,NHS England,Australia,148,2022-10-24,2024-11-08,746
+NCT60003626,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 2,Completed,Academic,National University of Singapore,United Kingdom,186,2024-01-04,2025-01-09,371
+NCT60003663,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 3,Completed,Government,National Institutes of Health,Germany,857,2023-04-18,2025-11-29,956
+NCT60003700,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 2,Recruiting,Government,NHS England,Australia,221,2020-09-15,2022-01-16,488
+NCT60003737,A Study of an Investigational Treatment for Epilepsy,Epilepsy,Phase 4,Completed,Industry,Takeda,Japan,873,2020-02-13,2020-12-05,296
+NCT60003774,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 2,"Active, not recruiting",Industry,Bristol Myers Squibb,France,114,2022-10-18,2023-11-26,404
+NCT60003811,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 3,Terminated,Government,NHS England,Canada,570,2024-06-21,2027-02-05,959
+NCT60003848,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 1/Phase 2,"Active, not recruiting",Industry,AstraZeneca,India,85,2023-11-13,2025-09-09,666
+NCT60003885,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 2,"Active, not recruiting",Government,National Institutes of Health,Canada,360,2019-08-18,2020-12-20,490
+NCT60003922,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 1/Phase 2,Completed,Academic,Mayo Clinic,United Kingdom,264,2020-12-18,2022-10-30,681
+NCT60003959,A Study of an Investigational Treatment for Migraine,Migraine,Phase 3,Recruiting,Academic,University of Oxford,Japan,655,2021-11-06,2023-01-27,447
+NCT60003996,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 4,"Active, not recruiting",Industry,Bristol Myers Squibb,Canada,779,2022-05-10,2023-05-11,366
+NCT60004033,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 2,Completed,Other,Wellcome Trust,India,315,2021-08-29,2022-10-12,409
+NCT60004070,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 4,Completed,Other,PATH,Australia,915,2022-01-29,2024-04-23,815
+NCT60004107,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 4,"Active, not recruiting",Academic,Harvard Medical School,Germany,995,2022-12-14,2024-04-28,501
+NCT60004144,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 3,"Active, not recruiting",Academic,Mayo Clinic,India,750,2019-06-11,2021-07-27,777
+NCT60004181,A Study of an Investigational Treatment for HIV Infection,HIV Infection,Phase 2,Completed,Government,NHS England,Australia,471,2020-12-20,2022-09-22,641
+NCT60004218,A Study of an Investigational Treatment for Multiple Sclerosis,Multiple Sclerosis,Phase 2,Withdrawn,Academic,Harvard Medical School,Japan,83,2022-04-23,2023-10-11,536
+NCT60004255,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 2,Completed,Academic,University of Oxford,Australia,300,2023-02-07,2025-01-06,699
+NCT60004292,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 2,Recruiting,Academic,Harvard Medical School,South Africa,10,2023-04-10,2025-04-16,737
+NCT60004329,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 3,Recruiting,Academic,UCSF,South Africa,429,2021-06-25,2023-03-18,631
+NCT60004366,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 4,Completed,Industry,Roche,United States,1064,2019-06-02,2020-07-20,414
+NCT60004403,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 1/Phase 2,Recruiting,Industry,Sanofi,Brazil,10,2023-09-13,2024-04-18,218
+NCT60004440,A Study of an Investigational Treatment for Obesity,Obesity,Phase 3,Terminated,Academic,Harvard Medical School,United States,759,2023-02-26,2025-10-22,969
+NCT60004477,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 3,Completed,Academic,UCSF,United States,988,2023-06-19,2025-07-24,766
+NCT60004514,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 1,Completed,Academic,Stanford University,United States,137,2022-09-28,2023-05-27,241
+NCT60004551,A Study of an Investigational Treatment for HIV Infection,HIV Infection,Phase 1/Phase 2,Terminated,Academic,University of Oxford,Germany,10,2022-09-07,2023-12-10,459
+NCT60004588,A Study of an Investigational Treatment for Migraine,Migraine,Phase 1,Terminated,Industry,Roche,Brazil,10,2021-10-23,2022-07-02,252
+NCT60004625,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 1,Completed,Academic,UCSF,United States,137,2020-12-14,2021-08-06,235
+NCT60004662,A Study of an Investigational Treatment for Obesity,Obesity,Phase 2,"Active, not recruiting",Industry,Amgen,Canada,128,2024-10-03,2025-10-05,367
+NCT60004699,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 4,Completed,Academic,Harvard Medical School,Japan,963,2019-05-08,2021-02-23,657
+NCT60004736,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 2,Completed,Academic,National University of Singapore,India,296,2019-11-27,2021-04-03,493
+NCT60004773,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 2,Recruiting,Industry,Sanofi,Australia,390,2024-12-13,2026-04-04,477
+NCT60004810,A Study of an Investigational Treatment for Obesity,Obesity,Phase 1,"Active, not recruiting",Government,Indian Council of Medical Research,Brazil,193,2021-05-30,2021-08-18,80
+NCT60004847,A Study of an Investigational Treatment for Obesity,Obesity,Phase 2,Recruiting,Industry,Pfizer,Canada,326,2023-10-15,2025-02-10,484
+NCT60004884,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 3,Recruiting,Industry,Pfizer,India,740,2023-11-04,2027-06-20,1324
+NCT60004921,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 2/Phase 3,Recruiting,Academic,UCSF,India,526,2023-08-10,2024-11-04,452
+NCT60004958,A Study of an Investigational Treatment for Obesity,Obesity,Phase 3,"Active, not recruiting",Other,PATH,France,708,2022-12-11,2026-03-23,1198
+NCT60004995,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 3,Completed,Industry,Takeda,Brazil,680,2023-02-14,2026-02-09,1091
+NCT60005032,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 3,Terminated,Other,PATH,South Africa,461,2019-04-18,2020-10-11,542
+NCT60005069,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 1,Completed,Academic,UCSF,Canada,135,2019-01-26,2019-10-12,259
+NCT60005106,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 1,"Active, not recruiting",Other,Bill & Melinda Gates Foundation,Brazil,175,2021-05-31,2021-11-21,174
+NCT60005143,A Study of an Investigational Treatment for Chronic Kidney Disease,Chronic Kidney Disease,Phase 2,"Active, not recruiting",Academic,Johns Hopkins University,United States,393,2020-09-29,2022-08-14,684
+NCT60005180,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 2,"Active, not recruiting",Industry,Bristol Myers Squibb,Australia,395,2022-01-23,2023-09-03,588
+NCT60005217,A Study of an Investigational Treatment for Multiple Sclerosis,Multiple Sclerosis,Phase 2,Completed,Academic,National University of Singapore,Brazil,262,2022-06-17,2024-06-07,721
+NCT60005254,A Study of an Investigational Treatment for Migraine,Migraine,Phase 1,Completed,Government,National Institutes of Health,France,76,2022-03-31,2022-11-21,235
+NCT60005291,A Study of an Investigational Treatment for Obesity,Obesity,Phase 1,Completed,Academic,UCSF,India,26,2023-06-15,2024-02-25,255
+NCT60005328,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 2,Completed,Industry,GSK,South Africa,69,2023-07-15,2024-11-16,490
+NCT60005365,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 2,Suspended,Industry,AbbVie,Japan,372,2023-01-22,2025-05-21,850
+NCT60005402,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 2,Completed,Industry,Takeda,France,476,2022-10-22,2024-06-11,598
+NCT60005439,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 2,Completed,Industry,Regeneron,Canada,10,2022-12-09,2024-04-12,490
+NCT60005476,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 1/Phase 2,Completed,Industry,AbbVie,United Kingdom,351,2019-11-05,2021-04-19,531
+NCT60005513,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 2,Recruiting,Academic,UCSF,Canada,282,2020-09-10,2021-08-18,342
+NCT60005550,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 3,Recruiting,Industry,Pfizer,France,615,2024-03-06,2026-05-12,797
+NCT60005587,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 1,Terminated,Government,Indian Council of Medical Research,South Africa,191,2024-09-07,2025-02-11,157
+NCT60005624,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 2,Terminated,Academic,UCSF,South Africa,216,2024-05-02,2024-07-05,64
+NCT60005661,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 1,Terminated,Industry,Gilead Sciences,India,26,2024-08-28,2025-04-10,225
+NCT60005698,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 4,Recruiting,Academic,UCSF,Canada,1068,2022-03-04,2022-11-18,259
+NCT60005735,A Study of an Investigational Treatment for Migraine,Migraine,Phase 1,Recruiting,Industry,Sanofi,India,295,2023-05-03,2023-11-30,211
+NCT60005772,A Study of an Investigational Treatment for Migraine,Migraine,Phase 3,Completed,Academic,Mayo Clinic,Canada,553,2022-06-24,2026-04-01,1377
+NCT60005809,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 1,"Active, not recruiting",Industry,Eli Lilly,Australia,10,2022-09-07,2023-06-22,288
+NCT60005846,A Study of an Investigational Treatment for Epilepsy,Epilepsy,Phase 1,"Active, not recruiting",Industry,Novartis,Canada,154,2022-06-19,2023-03-10,264
+NCT60005883,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 1/Phase 2,Suspended,Industry,Merck,India,10,2024-09-10,2025-12-10,456
+NCT60005920,A Study of an Investigational Treatment for Epilepsy,Epilepsy,Phase 1,Completed,Academic,Mayo Clinic,South Africa,138,2023-03-24,2023-12-19,270
+NCT60005957,A Study of an Investigational Treatment for Migraine,Migraine,Phase 3,Completed,Industry,GSK,Canada,560,2021-08-30,2025-04-15,1324
+NCT60005994,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 1/Phase 2,Completed,Other,Wellcome Trust,Germany,10,2023-02-15,2024-01-17,336
+NCT60006031,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 2,Completed,Industry,Eli Lilly,Australia,10,2020-10-25,2022-09-03,678
+NCT60006068,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 3,Completed,Industry,Sanofi,Brazil,424,2020-02-25,2022-05-13,808
+NCT60006105,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 2,"Active, not recruiting",Industry,Regeneron,Brazil,162,2020-08-26,2022-03-29,580
+NCT60006142,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 3,Terminated,Government,NHS England,United States,598,2023-06-12,2025-04-11,669
+NCT60006179,A Study of an Investigational Treatment for Rheumatoid Arthritis,Rheumatoid Arthritis,Phase 2,Completed,Government,Indian Council of Medical Research,Canada,313,2020-08-21,2022-05-23,640
+NCT60006216,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 3,Completed,Academic,National University of Singapore,South Africa,583,2019-01-22,2021-08-30,951
+NCT60006253,A Study of an Investigational Treatment for Asthma,Asthma,Phase 3,Recruiting,Academic,All India Institute of Medical Sciences,India,676,2022-03-26,2024-09-23,912
+NCT60006290,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 2,"Active, not recruiting",Industry,Pfizer,Japan,75,2019-03-09,2020-03-15,372
+NCT60006327,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 2,Completed,Industry,AbbVie,Australia,165,2021-02-06,2022-06-20,499
+NCT60006364,A Study of an Investigational Treatment for Multiple Sclerosis,Multiple Sclerosis,Phase 1,Recruiting,Industry,Eli Lilly,Brazil,167,2019-03-25,2019-09-07,166
+NCT60006401,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 4,Completed,Industry,Amgen,India,1119,2022-11-13,2024-03-20,493
+NCT60006438,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 3,"Active, not recruiting",Industry,Novartis,Canada,514,2022-10-18,2025-06-19,975
+NCT60006475,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 4,Recruiting,Industry,Roche,India,923,2024-02-18,2025-09-29,589
+NCT60006512,A Study of an Investigational Treatment for Asthma,Asthma,Phase 3,Completed,Industry,GSK,Brazil,850,2024-04-23,2026-09-29,889
+NCT60006549,A Study of an Investigational Treatment for Asthma,Asthma,Phase 2,Terminated,Industry,Biogen,Canada,321,2022-01-24,2023-11-23,668
+NCT60006586,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 3,Terminated,Industry,Roche,Japan,798,2024-07-30,2026-01-02,521
+NCT60006623,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 3,"Active, not recruiting",Industry,AbbVie,United Kingdom,655,2022-04-18,2024-08-09,844
+NCT60006660,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 2,Recruiting,Industry,Gilead Sciences,Japan,298,2022-12-10,2023-08-19,252
+NCT60006697,A Study of an Investigational Treatment for Multiple Sclerosis,Multiple Sclerosis,Phase 2/Phase 3,Completed,Academic,Stanford University,India,554,2023-07-22,2024-08-13,388
+NCT60006734,A Study of an Investigational Treatment for Chronic Kidney Disease,Chronic Kidney Disease,Phase 4,Completed,Academic,National University of Singapore,United States,1006,2020-06-01,2022-06-17,746
+NCT60006771,A Study of an Investigational Treatment for Multiple Sclerosis,Multiple Sclerosis,Phase 2,Withdrawn,Industry,Roche,Japan,403,2023-02-28,2024-01-11,317
+NCT60006808,A Study of an Investigational Treatment for HIV Infection,HIV Infection,Phase 1,Completed,Industry,Merck,Germany,75,2020-04-09,2021-01-27,293
+NCT60006845,A Study of an Investigational Treatment for Epilepsy,Epilepsy,Phase 2,Recruiting,Industry,Merck,Japan,217,2021-05-28,2023-04-22,694
+NCT60006882,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 1/Phase 2,Completed,Industry,Roche,Japan,10,2019-12-26,2021-07-10,562
+NCT60006919,A Study of an Investigational Treatment for Psoriasis,Psoriasis,Phase 3,"Active, not recruiting",Industry,Merck,France,266,2020-10-07,2022-10-05,728
+NCT60006956,A Study of an Investigational Treatment for Chronic Kidney Disease,Chronic Kidney Disease,Phase 3,Recruiting,Industry,AstraZeneca,United Kingdom,566,2021-08-27,2024-03-02,918
+NCT60006993,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 2/Phase 3,Recruiting,Other,Bill & Melinda Gates Foundation,South Africa,410,2019-12-20,2022-05-11,873
+NCT60007030,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 2,"Active, not recruiting",Academic,Johns Hopkins University,United Kingdom,92,2022-07-22,2023-09-05,410
+NCT60007067,A Study of an Investigational Treatment for Epilepsy,Epilepsy,Phase 2,Terminated,Academic,Mayo Clinic,United Kingdom,214,2023-11-08,2024-04-15,159
+NCT60007104,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 2,Completed,Industry,Regeneron,Germany,161,2022-11-18,2024-12-13,756
+NCT60007141,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 3,Completed,Academic,Harvard Medical School,United Kingdom,556,2022-05-25,2024-07-28,795
+NCT60007178,A Study of an Investigational Treatment for Chronic Kidney Disease,Chronic Kidney Disease,Phase 2/Phase 3,Recruiting,Industry,AbbVie,South Africa,188,2022-10-14,2025-01-14,823
+NCT60007215,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 1,Withdrawn,Academic,Harvard Medical School,Germany,34,2023-09-03,2024-04-14,224
+NCT60007252,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 2,Withdrawn,Industry,Amgen,Australia,285,2022-05-03,2023-01-21,263
+NCT60007289,A Study of an Investigational Treatment for Chronic Kidney Disease,Chronic Kidney Disease,Phase 2,Recruiting,Industry,AbbVie,United Kingdom,119,2022-07-04,2024-04-10,646
+NCT60007326,A Study of an Investigational Treatment for Multiple Sclerosis,Multiple Sclerosis,Phase 4,Completed,Industry,Eli Lilly,India,976,2022-07-31,2023-11-27,484
+NCT60007363,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 1/Phase 2,Completed,Industry,GSK,South Africa,420,2023-09-09,2024-11-05,423
+NCT60007400,A Study of an Investigational Treatment for Chronic Kidney Disease,Chronic Kidney Disease,Phase 3,Withdrawn,Academic,University of Oxford,United Kingdom,595,2024-08-02,2028-01-07,1253
+NCT60007437,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 2,Completed,Industry,Bristol Myers Squibb,Germany,196,2021-05-31,2022-10-01,488
+NCT60007474,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 2,Terminated,Academic,National University of Singapore,France,89,2019-02-03,2020-11-19,655
+NCT60007511,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 3,"Active, not recruiting",Industry,GSK,United States,694,2021-03-08,2023-03-09,731
+NCT60007548,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 2,"Active, not recruiting",Industry,AbbVie,South Africa,268,2020-05-01,2021-12-20,598
+NCT60007585,A Study of an Investigational Treatment for Multiple Sclerosis,Multiple Sclerosis,Phase 3,Completed,Government,National Institutes of Health,Germany,624,2024-09-16,2026-12-21,826
+NCT60007622,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 1,Completed,Industry,Bristol Myers Squibb,United Kingdom,327,2024-10-12,2025-10-11,364
+NCT60007659,A Study of an Investigational Treatment for Psoriasis,Psoriasis,Phase 1,Suspended,Academic,Harvard Medical School,South Africa,51,2022-10-09,2023-02-25,139
+NCT60007696,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 3,Completed,Academic,UCSF,Canada,574,2020-03-24,2023-10-28,1313
+NCT60007733,A Study of an Investigational Treatment for Type 2 Diabetes,Type 2 Diabetes,Phase 2/Phase 3,Completed,Academic,University of Oxford,United States,535,2024-05-21,2026-08-14,815
+NCT60007770,A Study of an Investigational Treatment for Migraine,Migraine,Phase 3,Completed,Academic,University of Oxford,United States,750,2020-03-26,2023-01-13,1023
+NCT60007807,A Study of an Investigational Treatment for Obesity,Obesity,Phase 1,"Active, not recruiting",Industry,Amgen,South Africa,10,2024-04-15,2025-03-16,335
+NCT60007844,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 3,Recruiting,Academic,National University of Singapore,Brazil,685,2023-03-24,2025-06-25,824
+NCT60007881,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 2,Completed,Academic,Harvard Medical School,South Africa,325,2024-06-06,2026-01-17,590
+NCT60007918,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 2,Withdrawn,Other,Wellcome Trust,Germany,346,2024-06-25,2025-10-06,468
+NCT60007955,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 2,Recruiting,Industry,Regeneron,Australia,143,2022-11-14,2025-03-30,867
+NCT60007992,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 1,Withdrawn,Industry,Regeneron,Japan,10,2021-11-16,2022-07-13,239
+NCT60008029,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 2,Recruiting,Industry,Pfizer,South Africa,443,2021-09-07,2023-03-14,553
+NCT60008066,A Study of an Investigational Treatment for Epilepsy,Epilepsy,Phase 1/Phase 2,Completed,Industry,Sanofi,Japan,45,2020-02-16,2021-03-08,386
+NCT60008103,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 4,Completed,Academic,National University of Singapore,Japan,776,2021-03-27,2022-07-25,485
+NCT60008140,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 3,Withdrawn,Industry,AbbVie,Germany,308,2024-12-31,2027-05-06,856
+NCT60008177,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 4,Completed,Government,National Institutes of Health,United States,806,2023-06-15,2024-11-01,505
+NCT60008214,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 3,Completed,Academic,Johns Hopkins University,Canada,660,2022-03-11,2023-06-21,467
+NCT60008251,A Study of an Investigational Treatment for Epilepsy,Epilepsy,Phase 2,Withdrawn,Government,NHS England,France,94,2021-02-28,2022-10-22,601
+NCT60008288,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 3,"Active, not recruiting",Industry,Sanofi,France,863,2021-03-02,2024-05-24,1179
+NCT60008325,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 3,Recruiting,Industry,Biogen,India,580,2021-01-26,2024-07-05,1256
+NCT60008362,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 1,Completed,Industry,Merck,Canada,10,2022-05-21,2022-10-12,144
+NCT60008399,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 3,"Active, not recruiting",Industry,Pfizer,Japan,792,2022-06-10,2025-08-10,1157
+NCT60008436,A Study of an Investigational Treatment for Non-Small Cell Lung Cancer,Non-Small Cell Lung Cancer,Phase 3,Recruiting,Government,NHS England,South Africa,678,2021-06-23,2024-01-11,932
+NCT60008473,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 2,Suspended,Industry,Gilead Sciences,Brazil,10,2024-04-12,2025-10-19,555
+NCT60008510,A Study of an Investigational Treatment for Asthma,Asthma,Phase 3,"Active, not recruiting",Academic,Johns Hopkins University,Brazil,574,2024-01-04,2025-09-01,606
+NCT60008547,A Study of an Investigational Treatment for HIV Infection,HIV Infection,Phase 1,Terminated,Government,National Institutes of Health,South Africa,313,2020-09-05,2021-07-26,324
+NCT60008584,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 1,Completed,Academic,Johns Hopkins University,Brazil,10,2023-12-30,2024-09-28,273
+NCT60008621,A Study of an Investigational Treatment for Epilepsy,Epilepsy,Phase 2,Recruiting,Academic,Harvard Medical School,United States,231,2023-06-10,2024-11-30,539
+NCT60008658,A Study of an Investigational Treatment for Asthma,Asthma,Phase 2/Phase 3,Completed,Industry,Pfizer,Brazil,327,2019-09-04,2021-09-13,740
+NCT60008695,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 1,Completed,Academic,All India Institute of Medical Sciences,Canada,166,2023-04-16,2023-06-17,62
+NCT60008732,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 2,"Active, not recruiting",Academic,Mayo Clinic,Canada,387,2020-04-30,2022-01-31,641
+NCT60008769,A Study of an Investigational Treatment for Epilepsy,Epilepsy,Phase 1,Suspended,Academic,Stanford University,France,10,2024-03-11,2024-09-18,191
+NCT60008806,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 2,Completed,Industry,Roche,France,127,2021-02-11,2023-05-12,820
+NCT60008843,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 1,"Active, not recruiting",Academic,Stanford University,Germany,142,2021-04-24,2022-04-01,342
+NCT60008880,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 2/Phase 3,"Active, not recruiting",Industry,Gilead Sciences,United States,419,2023-07-06,2024-08-02,393
+NCT60008917,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 1,Suspended,Industry,Regeneron,South Africa,10,2022-07-30,2022-11-19,112
+NCT60008954,A Study of an Investigational Treatment for Psoriasis,Psoriasis,Phase 1/Phase 2,Terminated,Other,PATH,Germany,170,2023-08-21,2024-09-27,403
+NCT60008991,A Study of an Investigational Treatment for HIV Infection,HIV Infection,Phase 3,Withdrawn,Academic,All India Institute of Medical Sciences,Brazil,640,2024-07-23,2027-10-12,1176
+NCT60009028,A Study of an Investigational Treatment for Ulcerative Colitis,Ulcerative Colitis,Phase 3,Completed,Industry,Roche,France,770,2023-03-22,2026-02-11,1057
+NCT60009065,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 3,Completed,Academic,National University of Singapore,United States,561,2023-08-18,2027-03-03,1293
+NCT60009102,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 2,Completed,Industry,Pfizer,Japan,352,2023-02-28,2025-05-01,793
+NCT60009139,A Study of an Investigational Treatment for Asthma,Asthma,Phase 1,Completed,Academic,Stanford University,India,10,2021-02-09,2021-11-13,277
+NCT60009176,A Study of an Investigational Treatment for Chronic Obstructive Pulmonary Disease,Chronic Obstructive Pulmonary Disease,Phase 1/Phase 2,Completed,Government,NHS England,United States,10,2021-05-17,2023-06-23,767
+NCT60009213,A Study of an Investigational Treatment for Alzheimer's Disease,Alzheimer's Disease,Phase 3,"Active, not recruiting",Government,Indian Council of Medical Research,South Africa,667,2021-04-17,2023-04-01,714
+NCT60009250,A Study of an Investigational Treatment for Psoriasis,Psoriasis,Phase 3,Completed,Industry,Sanofi,France,839,2021-12-07,2023-04-06,485
+NCT60009287,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 1,Suspended,Industry,Takeda,Canada,172,2021-04-12,2021-10-09,180
+NCT60009324,A Study of an Investigational Treatment for HIV Infection,HIV Infection,Phase 3,"Active, not recruiting",Industry,Eli Lilly,South Africa,695,2023-09-07,2025-12-26,841
+NCT60009361,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 2,Terminated,Industry,Biogen,Canada,46,2021-11-20,2023-06-01,558
+NCT60009398,A Study of an Investigational Treatment for Osteoarthritis,Osteoarthritis,Phase 2,"Active, not recruiting",Industry,Roche,Brazil,508,2024-06-23,2026-05-23,699
+NCT60009435,A Study of an Investigational Treatment for Breast Cancer,Breast Cancer,Phase 2,Terminated,Industry,Takeda,United States,370,2019-01-27,2019-09-14,230
+NCT60009472,A Study of an Investigational Treatment for Major Depressive Disorder,Major Depressive Disorder,Phase 1,Completed,Industry,Bristol Myers Squibb,Canada,10,2019-09-05,2020-01-31,148
+NCT60009509,A Study of an Investigational Treatment for Migraine,Migraine,Phase 4,"Active, not recruiting",Industry,Eli Lilly,Brazil,913,2023-08-12,2025-06-27,685
+NCT60009546,A Study of an Investigational Treatment for Hypertension,Hypertension,Phase 2,Completed,Industry,Gilead Sciences,Australia,262,2021-01-04,2022-09-02,606
+NCT60009583,A Study of an Investigational Treatment for Parkinson's Disease,Parkinson's Disease,Phase 1/Phase 2,Recruiting,Industry,Sanofi,France,300,2023-06-14,2025-06-30,747
+NCT60009620,A Study of an Investigational Treatment for COVID-19,COVID-19,Phase 2/Phase 3,Suspended,Industry,Biogen,India,431,2019-05-10,2021-09-03,847
